@@ -1,0 +1,19 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>عيادة د. أحمد سمير</title>
+<style>body{font-family:Arial;background:#eef7fb;color:#123;margin:0;padding:15px 15px 90px}
+.hero img{width:100%;height:230px;object-fit:cover;border-radius:20px}h1{color:#0284c7}
+.sub{color:#567}.cat{color:#0284c7;margin:25px 0 10px}
+.card{background:#fff;border-radius:20px;overflow:hidden;margin:15px 0;box-shadow:0 2px 10px #dde}
+.card img{width:100%;height:180px;object-fit:cover}.in{padding:15px}.in p{color:#567;line-height:1.8}
+.price{color:#0284c7;font-size:19px;font-weight:bold}
+.btn{display:block;background:#0284c7;color:#fff;text-align:center;padding:13px;border-radius:50px;text-decoration:none;font-weight:bold;margin-top:10px}
+.order{position:fixed;bottom:12px;right:12px;left:12px;background:#25d366;color:#fff;text-align:center;padding:16px;border-radius:50px;font-weight:bold;text-decoration:none}</style></head><body>
+<div class="hero"><img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=900">
+<h1>🦷 عيادة دكتور أحمد سمير</h1><p class="sub">⭐ 4.9 (980 مريض) • طب وتجميل الأسنان<br>المنصورة، شارع الجمهورية • يومياً 4 - 10 مساءً عدا الجمعة</p></div>
+<div id="list"></div><a class="order" href="https://wa.me/201044748578">💬 احجز موعدك واتساب</a><script>
+const data={"✨ تجميل الأسنان":[["تبييض بالليزر","ابتسامة أفتح في جلسة واحدة بدون ألم","يبدأ من 2,500 جنيه","photo-1606811841689-23dfddce3e95"],["قشرة تجميلية فينير","ابتسامة هوليوود طبيعية","يبدأ من 4,000 جنيه للسنة","photo-1588776814546-1ffcf47267a5"],["تقويم شفاف","تقويم غير مرئي ومتحرك","يبدأ من 18,000 جنيه بالتقسيط","photo-1606265752439-1f18756aa5fc"]],
+"🩺 علاج الأسنان":[["زراعة الأسنان","زرعة سويسرية بضمان مدى الحياة","يبدأ من 12,000 جنيه بالتقسيط","photo-1598256989800-fe5f95da9787"],["حشو تجميلي","حشو بلون السنة الطبيعي","يبدأ من 800 جنيه","photo-1609840114035-3c981b782dfe"],["علاج عصب","في جلسة واحدة وبدون ألم","يبدأ من 1,500 جنيه","photo-1629909613654-28e377c37b09"]],
+"👶 طب أسنان الأطفال":[["كشف وفلورايد للأطفال","فحص كامل وحماية من التسوس","300 جنيه","photo-1588776813677-77aaf5595b83"]]};
+let list=document.getElementById('list');
+for(let c in data){list.innerHTML+=`<h2 class="cat">${c}</h2>`;data[c].forEach(i=>{list.innerHTML+=`<div class="card"><img src="https://images.unsplash.com/${i[3]}?w=800"><div class="in"><h3>${i[0]}</h3><p>${i[1]}</p><span class="price">${i[2]}</span><a class="btn" href="https://wa.me/201044748578?text=${encodeURIComponent('عايز أحجز: '+i[0])}">احجز الخدمة دي</a></div></div>`})}
+</script></body></html>
